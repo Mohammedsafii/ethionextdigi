@@ -1,0 +1,45 @@
+@import "tailwindcss" source("../");
+
+:root {
+  --brand-blue: #1a56db;
+  --brand-blue-dark: #1e40af;
+  --brand-blue-light: #dbeafe;
+  --brand-green: #16a34a;
+  --brand-green-dark: #15803d;
+  --brand-green-light: #dcfce7;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #ffffff;
+  color: #1e293b;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+.prose h1,
+.prose h2,
+.prose h3 {
+  color: #1e293b;
+}
+
+.prose a {
+  color: var(--brand-blue);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #1a56db 0%, #1e40af 40%, #15803d 100%);
+}
+
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(26, 86, 219, 0.15);
+}
